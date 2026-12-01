@@ -98,7 +98,7 @@
 }
 
 /* Adaptare mobil */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .contact-section {
     padding: 11.5rem 4% 3.5rem;
   }

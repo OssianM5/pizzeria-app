@@ -172,10 +172,6 @@ function App() {
               </svg>
               <span className="cart-badge">{cartCount}</span>
             </button>
-
-            <button type="button" className="btn-pill">
-              Rezervă eveniment
-            </button>
           </div>
         </nav>
       </header>
@@ -210,9 +206,7 @@ function App() {
             >
               Vezi Meniul
             </button>
-            <button type="button" className="btn-outline">
-              Rezervă eveniment
-            </button>
+
           </div>
         </main>
       )}

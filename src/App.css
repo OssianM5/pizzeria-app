@@ -11,7 +11,7 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
   color: #ffffff;
   background-color: #121212;
   background-image: linear-gradient(rgba(14, 14, 14, 0.72), rgba(14, 14, 14, 0.84)),
@@ -38,8 +38,7 @@ body {
   width: 100%;
   position: sticky;
   top: 0;
-  left: 0;
-  z-index: 1000;
+  z-index: 2;
 }
 
 /* 1. Bara superioară cu telefonul */
@@ -85,20 +84,21 @@ body {
 .logo-container {
   display: flex;
   align-items: center;
-  width: 200px;
+  max-width: 120px;
   height: 78px;
   overflow: visible;
   flex-shrink: 0;
 }
 
 .logo-img {
-  height: 88px;
+  height: 100%;
+  /* scale: 2; */
   width: auto;
   max-width: none;
   object-fit: contain;
   display: block;
   mix-blend-mode: screen;
-  transform: translateY(20px) scale(2.85);
+  /* transform: translateY(20px) scale(2.85); */
   transform-origin: left center;
 }
 
@@ -216,24 +216,6 @@ body {
   gap: 1.2rem;
 }
 
-.btn-outline {
-  background-color: transparent;
-  color: #ffffff;
-  border: 2px solid #ffffff;
-  padding: 0.75rem 1.8rem;
-  border-radius: 50px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.25s ease;
-}
-
-.btn-outline:hover {
-  background-color: #ffffff;
-  color: #121212;
-}
-
-/* Siglă discretă pe fundal */
 .bg-watermark {
   position: fixed;
   top: 135px;
@@ -246,7 +228,7 @@ body {
 }
 
 .bg-watermark-img {
-  height: 250px;
+  height: 222px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -256,7 +238,7 @@ body {
 .bg-watermark--menu {
   top: 135px;
   left: 3%;
-  transform: translateX(0);
+  transform: translateX(25%);
 }
 
 /* Asigurăm că conținutul principal stă peste watermark */
@@ -310,7 +292,7 @@ body {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .cart-toast {
     left: 1rem;
     right: 1rem;
@@ -321,7 +303,7 @@ body {
 }
 
 /* Adaptare mobil */
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   html,
   body {
     background-attachment: scroll;
@@ -340,10 +322,10 @@ body {
     gap: 0.6rem;
   }
 
-  .logo-container {
+  /* .logo-container {
     width: 115px;
     height: 52px;
-  }
+  } */
 
   .logo-img {
     height: 52px;
@@ -357,11 +339,6 @@ body {
   .btn-pill {
     padding: 0.5rem 1.1rem;
     font-size: 0.82rem;
-  }
-
-  .btn-outline {
-    padding: 0.55rem 1.2rem;
-    font-size: 0.85rem;
   }
 
   .nav-links {
@@ -404,10 +381,10 @@ body {
     top: 155px;
     opacity: 0.3;
   }
-
+/* 
   .bg-watermark-img {
     height: 150px;
-  }
+  } */
 
   .bg-watermark--menu {
     top: 155px;

@@ -132,6 +132,7 @@ function MenuPage({ onAddToCart }) {
                       <span>ingrediente:</span> {item.ingredients}
                     </p>
                   </div>
+                  <img src="https://placehold.co/600x400/gray/white"></img>
                   <button
                     type="button"
                     className={`btn-add-cart ${isAdded ? "is-added" : ""}`}
